@@ -1,3 +1,4 @@
+# Try "find-root"
 # App Root Path Module
 
 [![Build Status](https://travis-ci.org/inxilpro/node-app-root-path.svg)](https://travis-ci.org/inxilpro/node-app-root-path) [![Dependency Status](https://david-dm.org/inxilpro/node-app-root-path.svg)](https://david-dm.org/inxilpro/node-app-root-path) [![Coverage Status](https://img.shields.io/coveralls/inxilpro/node-app-root-path.svg)](https://coveralls.io/r/inxilpro/node-app-root-path)
